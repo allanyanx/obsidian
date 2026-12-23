@@ -27,4 +27,13 @@ Se pueden utilizar frameworks automatizados como cypress, selenium, etc
 Se dan los resultados lol
 
 #### Gestión de defectos
-
+##### Abierto
+En este paso se da un análisis del defecto, si es válido, es complicado de corregir, etc si aplica se deriva al siguiente paso, caso contrario se descarta. También puede derivarse para otro sprint.
+##### Asignado
+Se asigna un puntaje a una tarea en particular, es un caso por caso. La tarea se abrio y se derivo a este paso.
+##### Corregido
+El tester reporta si se corrigio el problema ocurrido
+##### Reabierto
+El tester reporta si la prueba sobre el problema corregido genero un nuevo problema que genera un error en pruebas de regresión
+##### Cerrado
+Se ha corregido todo exitosamente
